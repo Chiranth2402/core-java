@@ -262,7 +262,7 @@ class DistrictFinder{
 		else if(stateName == "Uttar Pradesh"){
 			System.out.println("You have selected Uttar Pradesh , Here are the Districts");
 			
-			String[] uttarPrdaeshDistrricts={"Agra", "Aligarh", "Ambedkar Nagar", "Amethi", "Amroha", "Auraiya", "Ayodhya", "Azamgarh", 
+			String[] uttarPrdaeshDistrricts={"Agra", "Aligarh", "Ambedkar Nagar", "Amethi", "Amroha", "Ayodhya", "Azamgarh", 
 			"Baghpat", "Bahraich", "Ballia", "Balrampur", "Banda", "Barabanki", "Bareilly", "Basti", "Bhadohi", "Bijnor",
 			"Budaun", "Bulandshahr", "Chandauli", "Chitrakoot", "Deoria", "Etah", "Etawah", "Ayodhya", 
 			"Farrukhabad", "Fatehpur", "Firozabad", "Gautam Buddha Nagar", "Ghaziabad", "Ghazipur", "Gonda", 
